@@ -11,6 +11,8 @@
 !docs/screenshots/v2.5/
 !docs/screenshots/v2.5/*.webp
 !docs/screenshots/v2.5/*.svg
+!docs/screenshots/v2.6.7/
+!docs/screenshots/v2.6.7/*.webp
 !docs/*.md
 !.github/
 !.github/**
