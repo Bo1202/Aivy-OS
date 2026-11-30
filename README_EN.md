@@ -6,7 +6,7 @@
 
 **An AI that lives on your computer.** She listens, thinks, gets things done — and remembers you.
 
-[![Version](https://img.shields.io/badge/version-2.6.6-4fc3f7)](https://github.com/Bo1202/Aivy-OS/releases/latest)
+[![Version](https://img.shields.io/badge/version-2.6.7-4fc3f7)](https://github.com/Bo1202/Aivy-OS/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078d4?logo=windows)](#system-requirements)
 [![License](https://img.shields.io/badge/license-proprietary-555)](#license)
 
@@ -27,6 +27,7 @@ Aivy OS is an AI companion for Windows. She chats with you and listens to you, a
 - [System requirements](#system-requirements)
 - [FAQ](#faq)
 - [Privacy](#privacy)
+- [What's new in 2.6.7](#whats-new-in-267)
 - [What's new in 2.6.6](#whats-new-in-266)
 - [What's new in 2.6.5](#whats-new-in-265)
 - [What's new in 2.6.4](#whats-new-in-264)
@@ -108,7 +109,7 @@ Install skills and plugins, connect external tools over MCP, search files across
 
 > Aivy OS is a standalone Windows app, not a plugin or an npm / pnpm package. This repository only holds documentation; the app itself is the installer on [Releases](https://github.com/Bo1202/Aivy-OS/releases/latest).
 
-1. **Install**: download `Aivy OS Setup 2.6.6.exe` (listed as `Aivy.OS.Setup.2.6.6.exe`) from [Releases](https://github.com/Bo1202/Aivy-OS/releases/latest) and run it.
+1. **Install**: download `Aivy OS Setup 2.6.7.exe` (listed as `Aivy.OS.Setup.2.6.7.exe`) from [Releases](https://github.com/Bo1202/Aivy-OS/releases/latest) and run it.
 2. **Follow the first-run guide**: pick a model provider and enter your key (the key field tells you where to get one; press 获取模型 to choose from your available models), then name her and set an owner password.
 3. **Start**: type the owner password into the chat box; once she recognises you, talk to her and hand her tasks.
 
@@ -156,6 +157,20 @@ Open an [issue](https://github.com/Bo1202/Aivy-OS/issues) or email 4828797@qq.co
 - Conversations, memories and settings stay on your computer and never pass through our servers.
 - Only this computer is trusted by default: connections from the local network and other devices are refused; remote use has to be turned on by you, with an access passphrase.
 - With a cloud model, conversation content is sent to the model provider you chose; a local model keeps everything on your computer.
+
+## What's new in 2.6.7
+
+- **New · Video, understood**: send Aivy a video and she tells you what's in it — screen recordings, camera clips and downloaded clips alike; with a multimodal model that supports video, she takes in the picture, the sound and how things change over time.
+- **New · Problems, explained in Chinese**: when the model service runs into trouble, Aivy tells you in Chinese what happened and what to do next; in voice, she says it out loud.
+- **New · Know about new versions first**: when an update is out, the title bar lets you know; one click takes you to the download.
+- **Improved · Desktop control, steady and precise**: just like using it yourself — ask Aivy to open an app, click a button or type, and it gets done faster, with fewer slips; she reads the words on buttons directly, and zooms in on small ones before clicking; several steps in a row happen in one go; while you're using the keyboard or mouse, she waits for you to stop before taking over; while she works, a soft glow lines the edges of the screen, and when she's done the glow fades and you're back at your own window, with her reply right there.
+- **Improved · Your team, put to work**: bigger jobs go to your staff — gathering material, writing a long piece, changing some code — Aivy hands them off more readily and keeps herself free for you; the staff's working steps stay with the staff, keeping the main chat clear.
+- **Improved · External programs, connect and go**: external programs (MCP) connected with the one-line command from their instructions now start reliably on Windows, ready for Aivy and your staff to use.
+- **Improved · Conversations, at ease**: the moment she recognises you — as the password goes through, light spreads gently from the avatar and the interface unfolds; when your message waits behind something else, "thinking" shows only once she really starts; when a long conversation is being tidied or older ones are moving into memory, the interface tells you; she finds things you talked about before more accurately, and when the same matter was described differently over time she knows which is newer; a scheduled reminder that came due before you signed in runs as soon as you do.
+- **Improved · Steadier**: your conversation settings stay put after switching models or restarting; scheduled tasks are saved more reliably, along with a number of smaller fixes.
+- **Upgrading**: install over the old version; all settings and data are kept and activated users stay activated; scheduled tasks you gave Aivy keep running on time after the upgrade.
+
+Full notes: [Release Notes v2.6.7](https://github.com/Bo1202/Aivy-OS/releases/tag/v2.6.7).
 
 ## What's new in 2.6.6
 
