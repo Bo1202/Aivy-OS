@@ -6,7 +6,7 @@
 
 **An AI that lives on your computer.** She listens, thinks, gets things done — and remembers you.
 
-[![Version](https://img.shields.io/badge/version-2.6.7-4fc3f7)](https://github.com/Bo1202/Aivy-OS/releases/latest)
+[![Version](https://img.shields.io/badge/version-2.6.8-4fc3f7)](https://github.com/Bo1202/Aivy-OS/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078d4?logo=windows)](#system-requirements)
 [![License](https://img.shields.io/badge/license-proprietary-555)](#license)
 
@@ -27,6 +27,7 @@ Aivy OS is an AI companion for Windows. She chats with you and listens to you, a
 - [System requirements](#system-requirements)
 - [FAQ](#faq)
 - [Privacy](#privacy)
+- [What's new in 2.6.8](#whats-new-in-268)
 - [What's new in 2.6.7](#whats-new-in-267)
 - [What's new in 2.6.6](#whats-new-in-266)
 - [What's new in 2.6.5](#whats-new-in-265)
@@ -109,7 +110,7 @@ Install skills and plugins, connect external tools over MCP, search files across
 
 > Aivy OS is a standalone Windows app, not a plugin or an npm / pnpm package. This repository only holds documentation; the app itself is the installer on [Releases](https://github.com/Bo1202/Aivy-OS/releases/latest).
 
-1. **Install**: download `Aivy OS Setup 2.6.7.exe` (listed as `Aivy.OS.Setup.2.6.7.exe`) from [Releases](https://github.com/Bo1202/Aivy-OS/releases/latest) and run it.
+1. **Install**: download `Aivy OS Setup 2.6.8.exe` (listed as `Aivy.OS.Setup.2.6.8.exe`) from [Releases](https://github.com/Bo1202/Aivy-OS/releases/latest) and run it.
 2. **Follow the first-run guide**: pick a model provider and enter your key (the key field tells you where to get one; press 获取模型 to choose from your available models), then name her and set an owner password.
 3. **Start**: type the owner password into the chat box; once she recognises you, talk to her and hand her tasks.
 
@@ -157,6 +158,22 @@ Open an [issue](https://github.com/Bo1202/Aivy-OS/issues) or email 4828797@qq.co
 - Conversations, memories and settings stay on your computer and never pass through our servers.
 - Only this computer is trusted by default: connections from the local network and other devices are refused; remote use has to be turned on by you, with an access passphrase.
 - With a cloud model, conversation content is sent to the model provider you chose; a local model keeps everything on your computer.
+
+## What's new in 2.6.8
+
+- **New · Into the tray, there when you call**: the window can close, and the companionship doesn't have to stop — the first time you click close, you can choose to send it to the tray or quit; tick the box once and it follows your habit from then on, and you can change it any time in 设置 → 系统 (Settings → System); if voice is still on or something is still in progress, you're told before it closes; send it to the tray with voice on, and when you speak, she still listens and still answers.
+- **New · One press of Space, a moment of quiet**: for a moment's quiet, there's no need to end the conversation — in the voice screen, tap Space and the microphone turns off at once; tap it again and she's listening once more; while you're typing, a space is still a space.
+- **New · Startup, in full view**: every step, in view — when you open Aivy OS, how far it has got and how long it has taken are clear at a glance; on first launch or right after an upgrade, there's no need to guess what it's busy with.
+- **New · Each staff member, their own measure**: one team, different temperaments — on the staff card, set the temperature and thinking depth of each staff member separately: a little looser for those writing copy, a little tighter for those checking numbers.
+- **Improved · Desktop control, as if by your own hand**: what you hand to Aivy gets done more steadily and more precisely; she makes out the buttons, input boxes and lists in a window more clearly; menus opening, right-clicks and new windows that pop up midway are all taken in stride; ask her to open an app, and as soon as its window appears, she carries on; when the job is done, you're back at the window you were in, restored for you even if it was minimized.
+- **Improved · The web, more your way**: in the built-in browser, more can be done — right-click, double-click, click anywhere on a page; open a page, wait until it's ready and carry on, all in one go.
+- **Improved · Your team, at a glance**: who's busy, you can tell at once — while staff are working for you, the staff bar lights up 忙 (busy).
+- **Improved · Models, connected with ease**: OpenAI's new generation of models, ready once filled in; Gemini's new generation of models, smooth all the way through long tasks.
+- **Improved · Details, more thoughtful**: the preview panel, at your command, with every tab closable on its own; however narrow the window, there's room, as the input area arranges itself in two rows and leaves plenty of space for writing; even while she's busy with something else, she recognises you the moment you enter your password; when you reinstall a skill with the same name, the original copy is kept for you, and the same goes for upgrades.
+- **Improved · Steadier**: the underlying core and the built-in browser are upgraded to newer versions; settings are saved more reliably, along with a number of smaller fixes.
+- **Upgrading**: install over the old version; all settings and data are kept, including the skills you've installed, and activated users stay activated.
+
+Full notes: [Release Notes v2.6.8](https://github.com/Bo1202/Aivy-OS/releases/tag/v2.6.8).
 
 ## What's new in 2.6.7
 
